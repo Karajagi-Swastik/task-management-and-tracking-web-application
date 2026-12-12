@@ -1,0 +1,56 @@
+1 auth
+login ,logout ,create account,verify account
+
+2 todo
+CRUD of todos
+
+3 services
+Todo services,account srvices (use otp feature),security services (use otp feature),
+
+4 history feature
+history feature,
+
+5 Priorty feature (implement in main module)
+priority feature with default priority
+
+========================================================
+
+auth module
+
+feature
+1 login logout create account verify account using otp
+============================================================
+
+main module todos
+feature
+1 CRUD of todos and send email of todo operation like created,alter information or deleted
+2 build tracking sysyem and implement for tracking users all activity (sysyem like yt history)
+3 implement priority sysyem for todo like if one todo is very important then give that todo is high priority.
+4 finished todo list 
+5 implement security question feature like indian post bank payment bank security question (optional)
+================================================================
+
+3 services
+
+features
+
+1 Todo-Notification services
+this services send Notification related to todo CRUD 
+
+2 Account-Notification services
+this services send Notification related to account like any update/change in account,deletion of account,deactivation of account,etc.
+
+3 security-Notification services
+this security send Notification related to security like change password,forget password,etc.
+
+===============================================================================
+
+4 history feature
+
+1 implement history feature that include data like activity performed on account like change password,re-set/forgot password and activity/operation performed on todo like when which operation is done by user the operaition is like CRUD operaition.
+
+===================================================================================
+
+
+24-11-26
+status module is implemented and intergrated..
